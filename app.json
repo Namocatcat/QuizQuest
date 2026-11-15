@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "QuizQuest",
+    "slug": "quizquest",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+        "icon": "./assets/icon1.png",
+    "plugins": ["expo-notifications"],
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.quizquest.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6B3FE0"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.quizquest.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f48c3ce7-f9d9-40f9-88ed-875f53463c50"
+      }
+    }
+  }
+}

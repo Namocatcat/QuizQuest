@@ -1,4 +1,5 @@
 # QuizQuest (Expo Go)
+QuizQuest is an offline Android app for students who practice with quiz reviewers saved as PDFs. Import a PDF quiz (multiple choice, true/false, or identification), and the app automatically detects the questions and answers. You can then play it like a game with scores, streaks, and a timer, replay it with the questions shuffled, practice only the questions you got wrong, and track your progress on a profile. Everything works without internet and stays on your device.
 
 ## Setup (VS Code terminal)
 ```bash

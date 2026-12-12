@@ -1,7 +1,7 @@
 # QuizQuest (Expo Go)
 QuizQuest is an offline Android app for students who practice with quiz reviewers saved as PDFs. Import a PDF quiz (multiple choice, true/false, or identification), and the app automatically detects the questions and answers. You can then play it like a game with scores, streaks, and a timer, replay it with the questions shuffled, practice only the questions you got wrong, and track your progress on a profile. Everything works without internet and stays on your device.
 
-The Problem
+# The Problem
 
 Students often prepare for quizzes by re-reading notes or answering PDF reviewers. This has a few problems:
 
@@ -14,12 +14,12 @@ The Solution
 
 QuizQuest works fully offline. Import any PDF quiz (multiple choice, true/false, or identification) and the app detects the questions and answers automatically. You review the result, fix anything that was read wrong, and save it.
 
-Who It Is For
+# Who It Is For
 Students who practice with quiz reviewers saved as PDFs
 Teachers who make PDF quizzes for their students
 Features
 
-Importing
+# Importing
 
 Pick a PDF from your device and preview the detected questions and answers
 Edit the quiz title, question text, or correct answer before saving
@@ -28,7 +28,7 @@ Supports answers placed right after each question ("Answer: B") or in an answer 
 True/false quizzes are converted to two choices (A. True, B. False)
 Clear error messages for non-PDF files, empty PDFs, unreadable PDFs, or PDFs with no questions found
 
-Playing
+# Playing
 
 Multiple choice and identification questions (identification ignores uppercase/lowercase and extra spaces)
 Instant "Correct" or "Incorrect" feedback with the right answer shown
@@ -37,24 +37,24 @@ Unlimited attempts, with the question order shuffled each round
 Results screen with score (for example 8/10), accuracy, time, and best streak
 Each quiz on Home shows your best Play score and fastest time
 
-Practice
+# Practice
 
 Practice any quiz from the Quizzes tab without changing your Play stats (only a separate practice best score and time are saved)
 Practice my mistakes from the Profile tab: pick one quiz or "All quizzes" and review only the questions you missed in your latest Play round. The picker shows how many questions you missed in each quiz
 
-Profile and Progress
+# Profile and Progress
 
 Set a nickname and profile photo (or skip both and use the default avatar)
 Overall accuracy, best streak, total rounds played, and saved quizzes (Play rounds only)
 Best score for each saved quiz
 Reset progress while keeping your saved quizzes
 
-Reminders
+# Reminders
 
 Pick a saved quiz, choose one or more study dates on a calendar, and set a time
 Turn each reminder on or off, edit it, or delete it
 
-Other
+# Other
 
 Search your quizzes by title on the Home and Quizzes tabs
 Bottom navigation between Home, Quizzes, Reminders, and Profile
